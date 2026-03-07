@@ -26,9 +26,9 @@ We suggest you create a new environment: `conda create -n BAGE python=3.8`
 ## Running the code
 
 ```python
-$ python main.py --dataset TaFeng --lr 0.001 --l2 0.01 --nusers 7999 --nitems 10826 --maxlen 86 --n_layers 5 --num_blocks 2 --num_heads 1 --batch_size 100 --dim 32
+$ python main.py --dataset TaFeng --lr 0.01 --l2 0.001 --nusers 7999 --nitems 10826 --maxlen 86 --n_layers 5 --num_blocks 2 --num_heads 1 --batch_size 100 --dim 32
 $ python main.py --dataset Dunnhumby --lr 0.001 --l2 0.01 --nusers 5632 --nitems 8332 --maxlen 410 --n_layers 5 --num_blocks 2 --num_heads 1 --batch_size 100 --dim 32
-$ python main.py --2dataset Instacart --lr 0.001 --l2 0.01 --nusers 4787 --nitems 34358 --maxlen 100 --n_layers 5 --num_blocks 2 --num_heads 1 --batch_size 100 --dim 32
+$ python main.py --2dataset Instacart --lr 0.01 --l2 0.001 --nusers 4787 --nitems 34358 --maxlen 100 --n_layers 5 --num_blocks 2 --num_heads 1 --batch_size 100 --dim 32
 ```
 
 ## Reference
